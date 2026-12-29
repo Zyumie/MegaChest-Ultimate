@@ -1,0 +1,36 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.zyumie'
+version = '2.0.0'
+
+java {
+    toolchain { languageVersion = JavaLanguageVersion.of(25) }
+}
+
+repositories { mavenCentral() }
+
+def candidats = []
+def prop = providers.gradleProperty('hytaleServerJar').orNull
+if (prop) candidats << file(prop)
+candidats << file('libs/HytaleServer.jar')
+def appdata = System.getenv('APPDATA')
+if (appdata) candidats << file("$appdata/Hytale/install/release/package/game/latest/Server/HytaleServer.jar")
+
+def serverJar = candidats.find { it.isFile() }
+if (serverJar == null) {
+    throw new GradleException("HytaleServer.jar introuvable. Chemins testés :\n  " + candidats.join("\n  "))
+}
+println "JAR serveur utilisé : $serverJar"
+
+dependencies {
+    compileOnly files(serverJar)
+    testImplementation files(serverJar)
+    testImplementation platform('org.junit:junit-bom:5.11.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+test { useJUnitPlatform() }

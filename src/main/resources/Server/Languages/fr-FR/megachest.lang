@@ -1,0 +1,16 @@
+items.MegaChest_Copper.name = Coffre de Cuivre (Palier 1 • 48 emplacements)
+items.MegaChest_Copper.description = Niveau 1 — Capacité : 48 emplacements. Premiers renforts cuivrés pour étendre le stockage de base.
+items.MegaChest_Iron.name = Coffre de Fer (Palier 2 • 72 emplacements)
+items.MegaChest_Iron.description = Niveau 2 — Capacité : 72 emplacements. Armature en fer solide pour sécuriser vos ressources.
+items.MegaChest_Bronze.name = Coffre de Bronze (Palier 3 • 108 emplacements)
+items.MegaChest_Bronze.description = Niveau 3 — Capacité : 108 emplacements. Ornements et plaques en bronze résistant.
+items.MegaChest_Cobalt.name = Coffre de Cobalt (Palier 4 • 156 emplacements)
+items.MegaChest_Cobalt.description = Niveau 4 — Capacité : 156 emplacements. Finitions bleutées en cobalt pour les gros volumes.
+items.MegaChest_Mithril.name = Coffre de Mithril (Palier 5 • 216 emplacements)
+items.MegaChest_Mithril.description = Niveau 5 — Capacité : 216 emplacements. Finitions argentées en mithril alliant légèreté et contenance.
+items.MegaChest_Adamantite.name = Coffre d'Adamantite (Palier 6 • 288 emplacements)
+items.MegaChest_Adamantite.description = Niveau 6 — Capacité : 288 emplacements. Renforts sombres en adamantite pour inventaires denses.
+items.MegaChest_Thorium.name = Coffre de Thorium (Palier 7 • 384 emplacements)
+items.MegaChest_Thorium.description = Niveau 7 — Capacité : 384 emplacements. Détails distinctifs en thorium pour grandes réserves.
+items.MegaChest_Onyxium.name = Coffre Colossal d'Onyxium (Palier 8 • 576 emplacements)
+items.MegaChest_Onyxium.description = Niveau 8 — Capacité : 576 emplacements. Apparence prestigieuse en onyxium, sommet de la gamme MegaChest.

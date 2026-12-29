@@ -1,0 +1,36 @@
+$C = "Common.ui";
+
+Group {
+  LayoutMode: Center;
+
+  Group #Panel {
+    LayoutMode: Top;
+    Anchor: (Width: 510, Height: 610);
+    Background: #141820;
+    Padding: (Full: 14);
+
+    Label #CapacityLabel {
+      Anchor: (Height: 28, Bottom: 6);
+      Style: (FontSize: 18, TextColor: #ffffff);
+      Text: "";
+    }
+
+    Group #ChestGrid {
+      LayoutMode: TopScrolling;
+      ScrollbarStyle: $C.@DefaultScrollbarStyle;
+      Anchor: (Height: 312);
+    }
+
+    Label {
+      Anchor: (Height: 24, Top: 8, Bottom: 6);
+      Style: (FontSize: 16, TextColor: #ffffff);
+      Text: "Inventaire";
+    }
+
+    Group #PlayerGrid {
+      LayoutMode: TopScrolling;
+      ScrollbarStyle: $C.@DefaultScrollbarStyle;
+      Anchor: (Height: 208);
+    }
+  }
+}

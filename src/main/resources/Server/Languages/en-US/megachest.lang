@@ -1,0 +1,16 @@
+items.MegaChest_Copper.name = Copper Chest (Tier 1 • 48 Slots)
+items.MegaChest_Copper.description = Level 1 — Capacity: 48 slots. Copper reinforcements to expand basic storage.
+items.MegaChest_Iron.name = Iron Chest (Tier 2 • 72 Slots)
+items.MegaChest_Iron.description = Level 2 — Capacity: 72 slots. Sturdy iron framing for everyday resources.
+items.MegaChest_Bronze.name = Bronze Chest (Tier 3 • 108 Slots)
+items.MegaChest_Bronze.description = Level 3 — Capacity: 108 slots. Bronze trim and reinforced plating.
+items.MegaChest_Cobalt.name = Cobalt Chest (Tier 4 • 156 Slots)
+items.MegaChest_Cobalt.description = Level 4 — Capacity: 156 slots. Bluish cobalt accents for larger stockpiles.
+items.MegaChest_Mithril.name = Mithril Chest (Tier 5 • 216 Slots)
+items.MegaChest_Mithril.description = Level 5 — Capacity: 216 slots. Silvery mithril accents balancing capacity and craft.
+items.MegaChest_Adamantite.name = Adamantite Chest (Tier 6 • 288 Slots)
+items.MegaChest_Adamantite.description = Level 6 — Capacity: 288 slots. Dark adamantite bracing for heavy storage.
+items.MegaChest_Thorium.name = Thorium Chest (Tier 7 • 384 Slots)
+items.MegaChest_Thorium.description = Level 7 — Capacity: 384 slots. Distinct thorium detailing for massive reserves.
+items.MegaChest_Onyxium.name = Colossal Onyxium Chest (Tier 8 • 576 Slots)
+items.MegaChest_Onyxium.description = Level 8 — Capacity: 576 slots. Prestigious onyxium finish at the top of the MegaChest line.

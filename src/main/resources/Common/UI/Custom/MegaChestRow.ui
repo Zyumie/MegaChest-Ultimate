@@ -1,0 +1,148 @@
+Group {
+  LayoutMode: Left;
+  Anchor: (Height: 48, Bottom: 4);
+
+  Button #S0 {
+    Anchor: (Width: 48, Height: 48, Right: 4);
+    Background: #2a3140;
+
+    ItemIcon #Icon {
+      Anchor: (Full: 4);
+      Visible: false;
+    }
+
+    Label #Qty {
+      Anchor: (Right: 2, Bottom: 0, Height: 18);
+      Style: (FontSize: 13, TextColor: #ffffff, HorizontalAlignment: End, RenderBold: true);
+      Text: "";
+    }
+  }
+
+  Button #S1 {
+    Anchor: (Width: 48, Height: 48, Right: 4);
+    Background: #2a3140;
+
+    ItemIcon #Icon {
+      Anchor: (Full: 4);
+      Visible: false;
+    }
+
+    Label #Qty {
+      Anchor: (Right: 2, Bottom: 0, Height: 18);
+      Style: (FontSize: 13, TextColor: #ffffff, HorizontalAlignment: End, RenderBold: true);
+      Text: "";
+    }
+  }
+
+  Button #S2 {
+    Anchor: (Width: 48, Height: 48, Right: 4);
+    Background: #2a3140;
+
+    ItemIcon #Icon {
+      Anchor: (Full: 4);
+      Visible: false;
+    }
+
+    Label #Qty {
+      Anchor: (Right: 2, Bottom: 0, Height: 18);
+      Style: (FontSize: 13, TextColor: #ffffff, HorizontalAlignment: End, RenderBold: true);
+      Text: "";
+    }
+  }
+
+  Button #S3 {
+    Anchor: (Width: 48, Height: 48, Right: 4);
+    Background: #2a3140;
+
+    ItemIcon #Icon {
+      Anchor: (Full: 4);
+      Visible: false;
+    }
+
+    Label #Qty {
+      Anchor: (Right: 2, Bottom: 0, Height: 18);
+      Style: (FontSize: 13, TextColor: #ffffff, HorizontalAlignment: End, RenderBold: true);
+      Text: "";
+    }
+  }
+
+  Button #S4 {
+    Anchor: (Width: 48, Height: 48, Right: 4);
+    Background: #2a3140;
+
+    ItemIcon #Icon {
+      Anchor: (Full: 4);
+      Visible: false;
+    }
+
+    Label #Qty {
+      Anchor: (Right: 2, Bottom: 0, Height: 18);
+      Style: (FontSize: 13, TextColor: #ffffff, HorizontalAlignment: End, RenderBold: true);
+      Text: "";
+    }
+  }
+
+  Button #S5 {
+    Anchor: (Width: 48, Height: 48, Right: 4);
+    Background: #2a3140;
+
+    ItemIcon #Icon {
+      Anchor: (Full: 4);
+      Visible: false;
+    }
+
+    Label #Qty {
+      Anchor: (Right: 2, Bottom: 0, Height: 18);
+      Style: (FontSize: 13, TextColor: #ffffff, HorizontalAlignment: End, RenderBold: true);
+      Text: "";
+    }
+  }
+
+  Button #S6 {
+    Anchor: (Width: 48, Height: 48, Right: 4);
+    Background: #2a3140;
+
+    ItemIcon #Icon {
+      Anchor: (Full: 4);
+      Visible: false;
+    }
+
+    Label #Qty {
+      Anchor: (Right: 2, Bottom: 0, Height: 18);
+      Style: (FontSize: 13, TextColor: #ffffff, HorizontalAlignment: End, RenderBold: true);
+      Text: "";
+    }
+  }
+
+  Button #S7 {
+    Anchor: (Width: 48, Height: 48, Right: 4);
+    Background: #2a3140;
+
+    ItemIcon #Icon {
+      Anchor: (Full: 4);
+      Visible: false;
+    }
+
+    Label #Qty {
+      Anchor: (Right: 2, Bottom: 0, Height: 18);
+      Style: (FontSize: 13, TextColor: #ffffff, HorizontalAlignment: End, RenderBold: true);
+      Text: "";
+    }
+  }
+
+  Button #S8 {
+    Anchor: (Width: 48, Height: 48, Right: 4);
+    Background: #2a3140;
+
+    ItemIcon #Icon {
+      Anchor: (Full: 4);
+      Visible: false;
+    }
+
+    Label #Qty {
+      Anchor: (Right: 2, Bottom: 0, Height: 18);
+      Style: (FontSize: 13, TextColor: #ffffff, HorizontalAlignment: End, RenderBold: true);
+      Text: "";
+    }
+  }
+}
